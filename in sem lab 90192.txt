@@ -1,0 +1,44 @@
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>My First Web Project</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header>
+<h1>Welcome to My First Web Project</h1>
+<p class="tag">Initialization + First commit demo</p>
+</header>
+
+
+<main>
+<section>
+<h2>About this project</h2>
+<p>This small demo shows a minimal HTML project structure and the git commands to initialize a repository and make your first commit.</p>
+</section>
+
+
+<section class="example">
+<h3>Example code snippet</h3>
+<pre><code>&lt;!doctype html&gt;
+&lt;html&gt;...&lt;/html&gt;</code></pre>
+</section>
+
+
+<section class="next-steps">
+<h3>Next steps</h3>
+<ol>
+<li>Edit <code>index.html</code> to add your content.</li>
+<li>Follow the README instructions to initialize git & make the first commit.</li>
+<li>Push to a remote like GitHub when ready.</li>
+</ol>
+</section>
+</main>
+
+
+<footer>
+<small>Created for: Project initialization & first commit demo</small>
+</footer>
+</body>
+</html>
